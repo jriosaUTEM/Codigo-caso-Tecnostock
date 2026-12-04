@@ -2,6 +2,7 @@
 ## Usuario de prueba
 - Correo: admin@tecnostock.cl
 - Contraseña: 1234
+
 Modo de uso:
 1. Instalar XAMPP e iniciar Apache y MySQL.
 2. Copiar esta carpeta dentro de `C:\xampp\htdocs\tecnostock`.
